@@ -1,7 +1,7 @@
 # 조건문: if문, match문
 
 age = 17
-if age >= 10:
+if age >= 19:
     print("성년")
 else:
     print("미성년")
